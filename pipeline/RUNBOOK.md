@@ -102,3 +102,9 @@ Say plainly what was made, what failed, what was not checked. Do not claim a pin
 - The safety check in this sandbox refuses rm with wildcards; render into a new folder each time instead of clearing an old one.
 - Magnific still refused generation on 28 Nov (unpaid last payment). Rotation D cannot run until she fixes it; do rotation A that day instead and tell her.
 - Gumroad draft fcaxem (/l/numbers-1-to-20-worksheets) created 28 Nov, about 06:30 UTC; one product creation used.
+
+## Notes from the 29 Nov 2026 daily run
+- Magnific works again (plan Plus, 600,000 credits shown on 29 Nov). The repo was already cloned at /home/claude/inkwell-files in a detached HEAD that matched origin; git checkout -B main origin/main, then a normal push worked.
+- Wall art sets on plain paper backgrounds (botanical plates): the classic 4k upscale makes the empty paper blotchy on every image. scripts/paperfix.py fixes it: it builds the plant mask from the image before upscaling (smoother paper, clean mask), removes the blotchy band on the paper only and brings all six papers to one cream tone. Keep the images from before the upscale for this. Then scripts/botanical_pack.py (copy of woodblock_pack.py) names, zips and makes the two covers.
+- Prompt pattern that gave six matching plates with no text or insects: "Antique botanical illustration in the manner of early 19th century hand painted watercolor botanical plates: a single <plant> ..., centered on a plain warm cream aged paper background with wide empty margins. Plants only. No text, no lettering, no labels, no numbers, no signature, no border, no insects, no butterflies, no birds, no animals, no people."
+- Gumroad draft grcwmv (/l/mediterranean-botanical-prints) created 29 Nov, about 09:32 UTC; one product creation used.
