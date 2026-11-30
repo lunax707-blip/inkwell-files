@@ -114,4 +114,4 @@ Say plainly what was made, what failed, what was not checked. Do not claim a pin
 - A fixed Report date on the Settings tab keeps a sample file's weekly tables filled whatever day the buyer opens it; the blank file leaves it empty and follows TODAY().
 - Do not run the scripts from inside the repo without PYTHONDONTWRITEBYTECODE=1, or a __pycache__ folder gets committed.
 - AskUserQuestion and add_repo were not present in this session; the approval question went out as plain text options.
-- Gumroad draft ciaayl (/l/freelance-project-profit-tracker) created 30 Nov, about 06:40 UTC; one product creation used.
+- Gumroad draft ciaayl (/l/freelance-project-profit-tracker) created 30 Nov, about 06:30 UTC; one product creation used.
