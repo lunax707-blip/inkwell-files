@@ -115,3 +115,9 @@ Say plainly what was made, what failed, what was not checked. Do not claim a pin
 - Do not run the scripts from inside the repo without PYTHONDONTWRITEBYTECODE=1, or a __pycache__ folder gets committed.
 - AskUserQuestion and add_repo were not present in this session; the approval question went out as plain text options.
 - Gumroad draft ciaayl (/l/freelance-project-profit-tracker) created 30 Nov, about 06:30 UTC; one product creation used.
+
+## Notes from the 1 Dec 2026 daily run
+- Planner systems, third one: scripts/content_planner.py builds The Content Planner (4 PDFs, 50 pages). It imports the page class from focus_planner.py and only adds new pages, so keep both files; it must print WARNINGS 0. For the next planner, copy this pattern (subclass, set fp.NAME, fp.SEC, fp.PAGES) instead of copying the whole file.
+- scripts/contentcover.py makes both covers: desk cover from a Magnific flat lay with the props on the left, pages in the middle and the title on a cream panel on the right; "What is inside" grid of 12 pages.
+- The repo was already cloned at /home/claude/inkwell-files, in step with origin; a normal push worked. AskUserQuestion and add_repo were not present; the approval question went out as plain text options.
+- Gumroad draft zlsued (/l/content-planner-for-freelancers) created 1 Dec, about 06:30 UTC; one product creation used.
