@@ -168,7 +168,7 @@ for fn in ['Shapes_and_Patterns_Worksheets_US_Letter', 'Shapes_and_Patterns_Work
     txt = subprocess.run(['pdftotext', '-layout', OUT + fn + '.pdf', '-'], capture_output=True, text=True).stdout
     info = subprocess.run(['pdfinfo', OUT + fn + '.pdf'], capture_output=True, text=True).stdout
     ok('Pages:           %d' % d['pages'] in info and d['pages'] >= 50, fn + ' page count'); ok(('612 x 792' in info) if 'Letter' in fn else ('595.2' in info and '841.8' in info), fn + ' page size')
-    for bad, nm in [('—', 'em dash'), ('–', 'en dash'), ('·', 'middle dot'), ('•', 'bullet')]: ok(bad not in txt, fn + ' has ' + nm)
+    for bad, nm in [(chr(0x2014), 'em dash'), (chr(0x2013), 'en dash'), (chr(0xB7), 'middle dot'), (chr(0x2022), 'bullet')]: ok(bad not in txt, fn + ' has ' + nm)
     pages = txt.split('\f'); ok(all(('Page %s ' % e['page']) in txt for e in key if isinstance(e['page'], int) and e['kind'] != 'shown'), fn + ' key pages printed')
     for e in key:
         if isinstance(e['page'], int) and e['kind'] != 'shown': ok(e['title'] in pages[e['page'] - 1], fn + ' key title is on page %d' % e['page'])
