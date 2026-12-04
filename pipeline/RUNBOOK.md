@@ -141,4 +141,4 @@ Say plainly what was made, what failed, what was not checked. Do not claim a pin
 - Spreadsheet traps found: rounding a rate up needs ROUNDUP(ROUND(x/step,6),0)*step, or a rate that divides exactly can jump a whole step from floating point dust; wrap inputs in N() so an empty or text cell counts as 0 without an error; a header cell that holds only "#" trips the error value scan, write "No." instead.
 - Bar chart in openpyxl: for a horizontal bar chart, delete the value axis and switch on data labels; the value axis labels otherwise print rotated on top of the chart in LibreOffice renders.
 - The repo was already cloned at /home/claude/inkwell-files on main, in step with origin; a normal push worked. AskUserQuestion and add_repo were not present; the approval question went out as plain text options.
-- Gumroad draft jhfhil (/l/freelance-rate-calculator) created 4 Dec, about 09:36 UTC; one product creation used. Eleven drafts were waiting for approval after this run.
+- Gumroad draft jhfhil (/l/freelance-rate-calculator) created 4 Dec, about 06:33 UTC; one product creation used. Eleven drafts were waiting for approval after this run.
