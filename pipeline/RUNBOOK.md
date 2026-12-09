@@ -170,3 +170,10 @@ Say plainly what was made, what failed, what was not checked. Do not claim a pin
 - Do not format dates with TEXT() inside sentences (the format codes change with the spreadsheet language); show days left as a number instead.
 - The repo was already cloned at /home/claude/inkwell-files on main, in step with origin; a normal push worked. AskUserQuestion and add_repo were not present; the approval question went out as plain text options.
 - Gumroad draft ftnmhb (/l/freelance-expense-tracker) created 8 Dec, about 06:34 UTC; one product creation used. Fifteen drafts were waiting for approval after this run.
+
+## Notes from the 9 Dec 2026 daily run
+- Planner systems, fifth one: scripts/project_planner.py builds The Client Project Planner (4 PDFs, 52 pages, one client project from first contact to final invoice). It subclasses G from goal_planner.py (which subclasses P from focus_planner.py), so keep all three; it must print WARNINGS 0. New reusable parts: numrows() draws numbered rows with a title, a hint and two writing lines; twolists() draws two printed checklists side by side; a twelve week workload grid; an eight week calendar; a twenty box hours meter.
+- scripts/projectplannercover.py makes both covers (generated from goalcover.py by text replacement; desk cover with title panel, "What is inside" grid of 12 pages on navy). Pages rendered with pdftoppm -r 110 into a pages folder.
+- Planners done so far: freelancer weekly, focus (ADHD friendly), content, goal, client project. Ideas left: money and admin planner, launch planner for a digital product, daily planner pad.
+- The repo was already cloned at /home/claude/inkwell-files on main, in step with origin; a normal push worked. AskUserQuestion and add_repo were not present; the approval question went out as plain text options.
+- Gumroad draft hqgloy (/l/client-project-planner) created 9 Dec, about 06:40 UTC; one product creation used. Sixteen drafts were waiting for approval after this run.
