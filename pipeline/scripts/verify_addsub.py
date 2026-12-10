@@ -6,7 +6,7 @@ import json, subprocess, re, collections, itertools
 
 OUT = '/home/claude/book/out/addsub/'
 FILES = ['Addition_and_Subtraction_to_20_Worksheets_US_Letter', 'Addition_and_Subtraction_to_20_Worksheets_A4']
-MIN = '−'
+MIN = chr(0x2212)
 PLURAL = {'star': 'stars', 'apple': 'apples', 'balloon': 'balloons', 'car': 'cars', 'boat': 'boats', 'flower': 'flowers', 'leaf': 'leaves',
           'kite': 'kites', 'ball': 'balls', 'house': 'houses', 'tree': 'trees', 'cupcake': 'cupcakes', 'rocket': 'rockets',
           'umbrella': 'umbrellas', 'heart': 'hearts'}
@@ -192,7 +192,7 @@ for fn in FILES:
     ok(seen_pages == set(range(3, first_key - 1)), fn + ' every worksheet page is in the key: missing %s' % sorted(set(range(3, first_key - 1)) - seen_pages))
     # the PDF itself
     txt = subprocess.run(['pdftotext', '-layout', OUT + fn + '.pdf', '-'], capture_output=True, text=True).stdout
-    for ch, nm in [('—', 'em dash'), ('–', 'en dash'), ('·', 'middle dot'), ('•', 'bullet'), ('―', 'bar'), ('‒', 'figure dash')]:
+    for ch, nm in [(chr(0x2014), 'em dash'), (chr(0x2013), 'en dash'), (chr(0xB7), 'middle dot'), (chr(0x2022), 'bullet'), (chr(0x2015), 'bar'), (chr(0x2012), 'figure dash')]:
         ok(ch not in txt, fn + ' contains ' + nm)
     pages = txt.split('\f'); keytxt = re.sub(r'\s+', ' ', ' '.join(pages[first_key - 1:]))
     for e in key:
