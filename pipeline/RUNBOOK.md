@@ -202,3 +202,11 @@ Say plainly what was made, what failed, what was not checked. Do not claim a pin
 - Spreadsheets done so far: invoice tracker, irregular income budget, project profit tracker, rate calculator, expense tracker, client and lead tracker. Ideas left: tax set aside calculator, yearly income dashboard, savings runway calculator.
 - The repo was already cloned at /home/claude/inkwell-files on main, in step with origin; a normal push worked. AskUserQuestion and add_repo were not present; the approval question went out as plain text options.
 - Gumroad draft ionhao (/l/freelance-client-lead-tracker) created 12 Dec, about 09:35 UTC; one product creation used. Fourteen drafts were waiting for approval after this run.
+
+## Notes from the 13 Dec 2026 daily run
+- Planner systems, sixth one: scripts/money_planner.py builds The Money and Admin Planner (4 PDFs, 52 pages). It subclasses C from project_planner.py (which subclasses G and P), so keep all four files; it must print WARNINGS 0. New reusable parts: lettered() draws rows A to G with an amount box (tinted for results), tickpage() draws four printed checklists and two tinted boxes, arrow() draws a small arrowhead, and the Money map page shows how to draw a simple flow diagram with boxes and connectors.
+- scripts/moneyplannercover.py makes both covers (same layout as projectplannercover.py). The flat lay prompt with all props "on the far left edge" and "the whole centre and the right two thirds empty" gave a usable background on the first try.
+- A grid() of four boxes under a table leaves one writing line per box on US Letter; use two boxes there.
+- Planners done so far: freelancer weekly, focus (ADHD friendly), content, goal, client project, money and admin. Ideas left: launch planner for a digital product, daily planner pad, new freelancer first 90 days.
+- The repo was already cloned at /home/claude/inkwell-files in a detached HEAD with local main behind origin; git checkout main, git pull --ff-only, then a normal push worked. add_repo was not present; AskUserQuestion was not present either, so the approval question went out as plain text options.
+- Gumroad draft gkcwf (/l/money-admin-planner) created 13 Dec, about 09:32 UTC; one product creation used. Fourteen drafts were waiting for approval after this run.
